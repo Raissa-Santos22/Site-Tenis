@@ -18,6 +18,11 @@ O projeto consiste em um site de apresentação de produtos, com uma seleção d
 - Apresentação dos preços.
 - Botões em cada produto.
 
+ ## ✨ Demonstração Tela
+ ![Página inicial do projeto](screenshot/TelaSiteTenis.png)
+
+  
+
 ## 🎓 Contexto acadêmico
 
 Projeto desenvolvido como atividade prática durante o curso Técnico em Desenvolvimento de Sistemas na disciplina Programação Web 1 , com foco na aplicação dos conhecimentos de HTML5 e CSS3.
